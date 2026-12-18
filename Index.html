@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7f4">
+<title>My Rental — ระบบจัดการห้องเช่า</title>
+<style>
+:root{--bg:#f5f7f4;--card:#fff;--ink:#20312b;--muted:#78867f;--line:#e7ece7;--green:#246b52;--green2:#e8f3ed;--gold:#c58a37;--red:#b95757;--shadow:0 8px 24px rgba(31,55,43,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:22px 22px 90px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:15px;background:var(--green);color:white;display:grid;place-items:center;font-size:22px}.brand h1{font-size:20px;margin:0}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}.month{border:1px solid var(--line);background:white;padding:10px 13px;border-radius:12px;color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:220px 1fr;gap:22px}.side{background:white;border:1px solid var(--line);border-radius:18px;padding:12px;height:max-content;position:sticky;top:16px}.nav{width:100%;border:0;background:transparent;text-align:left;padding:13px 12px;border-radius:11px;color:#637169;margin:2px 0;font-size:14px}.nav.active,.nav:hover{background:var(--green2);color:var(--green);font-weight:650}.nav span{display:inline-block;width:26px}.content{min-width:0}.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}.heading h2{font-size:24px;margin:0 0 5px}.heading p{margin:0;color:var(--muted);font-size:13px}.primary,.secondary,.danger{border:0;border-radius:11px;padding:11px 15px;font-weight:650;font-size:13px}.primary{background:var(--green);color:#fff}.secondary{background:var(--green2);color:var(--green)}.danger{background:#fff0f0;color:var(--red)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.stat,.panel,.room,.invoice{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.stat{padding:17px}.stat label{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:9px}.stat small{color:var(--muted);font-size:11px}.panel{padding:19px;margin-bottom:16px}.panel h3{margin:0 0 15px;font-size:16px}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.quick button{background:#fbfcfa;border:1px solid var(--line);border-radius:13px;text-align:left;padding:15px;color:var(--ink)}.quick b{display:block;margin:7px 0 3px;font-size:14px}.quick small{color:var(--muted);font-size:11px}.quick .ico{font-size:20px}.hint{padding:13px 15px;background:#fff8e9;border:1px solid #f3e5c7;color:#80602c;border-radius:12px;font-size:12px;line-height:1.6;margin-bottom:16px}.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.room{padding:14px}.room-top{display:flex;justify-content:space-between;align-items:center}.room strong{font-size:16px}.badge{font-size:10px;border-radius:20px;padding:5px 8px;background:#f1f3f1;color:#718078}.room p{font-size:12px;color:var(--muted);margin:9px 0}.room button{border:0;background:transparent;color:var(--green);padding:0;font-size:12px;font-weight:650}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);outline-color:var(--green)}.field.full{grid-column:1/-1}.calc{background:#f7faf7;border-radius:13px;padding:15px;margin-top:14px}.calc-row{display:flex;justify-content:space-between;padding:6px 0;font-size:13px;color:#66746c}.calc-row.total{border-top:1px solid var(--line);margin-top:7px;padding-top:13px;color:var(--ink);font-weight:750;font-size:17px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:500px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);font-size:12px}th{color:var(--muted);font-weight:600}td{color:var(--ink)}.empty{text-align:center;color:var(--muted);padding:26px 10px;font-size:13px}.invoice{padding:22px;max-width:650px;margin:auto}.invoice-head{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:15px}.invoice h3{margin:0 0 5px}.invoice p{font-size:12px;color:var(--muted);margin:3px 0}.invoice-total{font-size:22px;font-weight:800;color:var(--green)}.muted{color:var(--muted)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.hidden{display:none!important}.foot{text-align:center;color:#9aa59f;font-size:11px;margin-top:24px}.modal-backdrop{position:fixed;inset:0;background:#17251f88;display:grid;place-items:center;padding:16px;z-index:20}.modal{background:#fff;border-radius:18px;padding:20px;width:min(100%,480px);box-shadow:0 20px 60px #0003}.modal h3{margin:0 0 15px}.modal .field{margin-bottom:12px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}
+@media(max-width:760px){.app{padding:15px 13px 90px}.layout{display:block}.side{position:fixed;z-index:5;bottom:0;left:0;right:0;top:auto;border-radius:16px 16px 0 0;padding:6px;display:flex;justify-content:space-around;box-shadow:0 -5px 20px #20312b12}.nav{width:auto;flex:1;text-align:center;padding:9px 3px;font-size:10px;margin:0}.nav span{display:block;width:auto;font-size:17px;margin-bottom:3px}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{padding:13px}.stat strong{font-size:21px}.room-grid{grid-template-columns:repeat(2,1fr)}.quick{grid-template-columns:1fr}.heading{align-items:flex-start;flex-direction:column}.month{font-size:11px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+@media print{body{background:#fff}.top,.side,.heading,.hint,.actions,.foot{display:none!important}.app{padding:0}.layout{display:block}.content>*:not(#invoiceView){display:none!important}#invoiceView{display:block!important}.invoice{box-shadow:none;border:0}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">⌂</div><div><h1>My Rental</h1><p>ระบบจัดการห้องเช่า · 18 ห้อง</p></div></div>
+ <div class="month" id="today"></div>
+</header>
+<div class="layout">
+ <nav class="side">
+  <button class="nav active" data-page="dashboard"><span>▦</span>ภาพรวม</button>
+  <button class="nav" data-page="rooms"><span>⌂</span>ห้องพัก</button>
+  <button class="nav" data-page="billing"><span>▤</span>ออกบิล</button>
+  <button class="nav" data-page="history"><span>◷</span>ประวัติบิล</button>
+  <button class="nav" data-page="settings"><span>⚙</span>ตั้งค่า</button>
+ </nav>
+ <main class="content">
+  <section id="dashboard" class="page">
+   <div class="heading"><div><h2>ภาพรวม</h2><p>ยินดีต้อนรับสู่ระบบจัดการห้องเช่าของคุณ</p></div><button class="primary" onclick="showPage('billing')">＋ สร้างบิล</button></div>
+   <div class="hint">รุ่นทดลอง 02: เพิ่มชื่อผู้เช่า เบอร์ติดต่อ ค่าเช่า และกำหนดสถานะห้องว่าง/มีผู้เช่าได้แล้ว ข้อมูลยังบันทึกอยู่ในเบราว์เซอร์ของอุปกรณ์นี้</div>
+   <div class="stats">
+    <div class="stat"><label>ห้องทั้งหมด</label><strong>18</strong><small>ห้องในระบบ</small></div>
+    <div class="stat"><label>มีผู้เช่า</label><strong id="occupied">0</strong><small>ห้องที่เพิ่มชื่อผู้เช่าแล้ว</small></div>
+    <div class="stat"><label>รอชำระ</label><strong id="pending">0 ฿</strong><small>จากบิลที่ยังไม่ยืนยัน</small></div>
+    <div class="stat"><label>รับชำระแล้ว</label><strong id="paid">0 ฿</strong><small>ยอดที่ยืนยันแล้ว</small></div>
+   </div>
+   <div class="panel"><h3>ทางลัด</h3><div class="quick">
+    <button onclick="showPage('rooms')"><span class="ico">🏠</span><b>จัดการห้องพัก</b><small>เพิ่มชื่อผู้เช่าและค่าเช่า</small></button>
+    <button onclick="showPage('billing')"><span class="ico">🧾</span><b>ออกบิลประจำเดือน</b><small>กรอกเลขมิเตอร์และคำนวณ</small></button>
+    <button onclick="showPage('history')"><span class="ico">📚</span><b>ดูประวัติบิล</b><small>ตรวจสอบยอดย้อนหลัง</small></button>
+   </div></div>
+   <div class="panel"><h3>สถานะห้องพัก</h3><div id="dashboardRooms" class="room-grid"></div></div>
+  </section>
+  <section id="rooms" class="page hidden">
+   <div class="heading"><div><h2>จัดการห้องพัก</h2><p>เพิ่มข้อมูลผู้เช่าและค่าเช่าของแต่ละห้อง</p></div></div>
+   <div class="hint">แตะ “แก้ไขข้อมูล” ในแต่ละห้อง เพื่อใส่ชื่อผู้เช่า ค่าเช่า และสถานะห้อง</div>
+   <div id="roomGrid" class="room-grid"></div>
+  </section>
+  <section id="billing" class="page hidden">
+   <div class="heading"><div><h2>ออกบิลค่าเช่า</h2><p>กรอกเลขมิเตอร์ปัจจุบัน ระบบจะคำนวณหน่วยและยอดเงินให้</p></div></div>
+   <div class="panel">
+    <h3>ข้อมูลบิล</h3>
+    <div class="form-grid">
+     <div class="field"><label>เลือกห้อง</label><select id="billRoom"></select></div>
+     <div class="field"><label>ประจำเดือน</label><input id="billMonth" type="month"></div>
+     <div class="field"><label>ค่าเช่า (บาท)</label><input id="rent" type="number" min="0" value="0"></div>
+     <div class="field"><label>วันครบกำหนดชำระ</label><input id="due" type="date"></div>
+    </div>
+   </div>
+   <div class="panel">
+    <h3>เลขมิเตอร์ครั้งก่อนและครั้งนี้</h3>
+    <div class="form-grid">
+     <div class="field"><label>ไฟห้อง · ครั้งก่อน</label><input id="prevRoom" type="number" min="0" value="0"></div>
+     <div class="field"><label>ไฟห้อง · ครั้งนี้</label><input id="currRoom" type="number" min="0" value="0"></div>
+     <div class="field"><label>ไฟแอร์ · ครั้งก่อน</label><input id="prevAc" type="number" min="0" value="0"></div>
+     <div class="field"><label>ไฟแอร์ · ครั้งนี้</label><input id="currAc" type="number" min="0" value="0"></div>
+     <div class="field"><label>น้ำ · ครั้งก่อน</label><input id="prevWater" type="number" min="0" value="0"></div>
+     <div class="field"><label>น้ำ · ครั้งนี้</label><input id="currWater" type="number" min="0" value="0"></div>
+     <div class="field"><label>ค่าใช้จ่ายอื่น (บาท)</label><input id="other" type="number" min="0" value="0"></div>
+     <div class="field"><label>หมายเหตุค่าใช้จ่ายอื่น</label><input id="otherNote" type="text" placeholder="เช่น ค่าขยะ"></div>
+    </div>
+    <div class="calc" id="calculation"></div>
+    <div class="actions"><button class="primary" onclick="createBill()">สร้างบิลและบันทึก</button><button class="secondary" onclick="resetBilling()">ล้างข้อมูล</button></div>
+   </div>
+  </section>
+  <section id="history" class="page hidden">
+   <div class="heading"><div><h2>ประวัติบิล</h2><p>รายการบิลที่สร้างในอุปกรณ์นี้</p></div></div>
+   <div class="panel"><div class="table-wrap"><table><thead><tr><th>ห้อง</th><th>เดือน</th><th>ยอดรวม</th><th>สถานะ</th><th>รายละเอียด</th></tr></thead><tbody id="historyRows"></tbody></table></div><div id="historyEmpty" class="empty">ยังไม่มีบิล — เริ่มสร้างบิลได้ที่เมนู “ออกบิล”</div></div>
+  </section>
+  <section id="settings" class="page hidden">
+   <div class="heading"><div><h2>ตั้งค่าระบบ</h2><p>กำหนดราคาต่อหน่วยและข้อมูลผู้ให้เช่า</p></div></div>
+   <div class="panel"><h3>อัตราค่าสาธารณูปโภค</h3><div class="form-grid">
+    <div class="field"><label>ค่าไฟห้อง (บาท/หน่วย)</label><input id="rateRoom" type="number" min="0" step=".01" value="8"></div>
+    <div class="field"><label>ค่าไฟแอร์ (บาท/หน่วย)</label><input id="rateAc" type="number" min="0" step=".01" value="9"></div>
+    <div class="field"><label>ค่าน้ำ (บาท/หน่วย)</label><input id="rateWater" type="number" min="0" step=".01" value="15"></div>
+    <div class="field"><label>ชื่อหอพัก/ผู้ให้เช่า</label><input id="propertyName" type="text" placeholder="เช่น บ้านสุขใจ"></div>
+    <div class="field"><label>เบอร์ติดต่อ</label><input id="contact" type="tel" placeholder="เบอร์โทรศัพท์"></div>
+    <div class="field"><label>บัญชี/ข้อความสำหรับชำระเงิน</label><input id="paymentInfo" type="text" placeholder="ธนาคาร / เลขบัญชี / ชื่อบัญชี"></div>
+   </div><div class="actions"><button class="primary" onclick="saveSettings()">บันทึกการตั้งค่า</button></div></div>
+   <div class="hint">ข้อมูลรุ่นทดลองบันทึกไว้ในเบราว์เซอร์ของอุปกรณ์นี้เท่านั้น ยังไม่ซิงก์ข้าม iPad/โทรศัพท์ และยังไม่มีระบบล็อกอินหรืออัปโหลดสลิปจริง เราจะเพิ่มระบบออนไลน์และสิทธิ์ผู้เช่าในขั้นต่อไป</div>
+  </section>
+  <section id="invoiceView" class="page hidden"></section>
+ </main>
+</div>
+<div class="foot">My Rental · Prototype 02 · ข้อมูลทดลองเก็บในอุปกรณ์นี้</div>
+<div id="roomModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+ <div class="modal">
+  <h3>แก้ไขข้อมูลห้อง <span id="editRoomLabel"></span></h3>
+  <input type="hidden" id="editRoomNumber">
+  <div class="field"><label>ชื่อผู้เช่า</label><input id="editTenant" type="text" placeholder="กรอกชื่อ-นามสกุล"></div>
+  <div class="field"><label>เบอร์โทรศัพท์</label><input id="editPhone" type="tel" placeholder="กรอกเบอร์ติดต่อ"></div>
+  <div class="field"><label>ค่าเช่ารายเดือน (บาท)</label><input id="editRent" type="number" min="0" inputmode="decimal"></div>
+  <div class="field"><label>สถานะห้อง</label><select id="editOccupied"><option value="occupied">มีผู้เช่า</option><option value="vacant">ห้องว่าง</option></select></div>
+  <div class="modal-actions"><button class="secondary" onclick="closeRoomEditor()">ยกเลิก</button><button class="primary" onclick="saveRoomEditor()">บันทึกข้อมูล</button></div>
+ </div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const rooms=Array.from({length:18},(_,i)=>({number:String(101+i),tenant:"",rent:0,occupied:false,prevRoom:0,prevAc:0,prevWater:0}));
+let bills=JSON.parse(localStorage.getItem("mr_bills")||"[]");
+let settings=JSON.parse(localStorage.getItem("mr_settings")||'{"rateRoom":8,"rateAc":9,"rateWater":15,"propertyName":"","contact":"","paymentInfo":""}');
+let roomData=JSON.parse(localStorage.getItem("mr_rooms")||"null")||rooms;roomData=roomData.map(r=>({...r,phone:r.phone||""}));
+const money=n=>Number(n||0).toLocaleString("th-TH",{minimumFractionDigits:2,maximumFractionDigits:2})+" ฿";
+const num=id=>Math.max(0,Number($(id).value)||0);
+function persist(){localStorage.setItem("mr_rooms",JSON.stringify(roomData));localStorage.setItem("mr_bills",JSON.stringify(bills));}
+function showPage(name){document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));$(name).classList.remove("hidden");document.querySelectorAll(".nav").forEach(b=>b.classList.toggle("active",b.dataset.page===name));if(name==="history")renderHistory();if(name==="rooms")renderRooms();if(name==="dashboard")renderDashboard();}
+document.querySelectorAll(".nav").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$("today").textContent=new Date().toLocaleDateString("th-TH",{year:"numeric",month:"long"});
+function roomCard(r){let occupied=!!r.tenant;return `<div class="room"><div class="room-top"><strong>ห้อง ${r.number}</strong><span class="badge" style="${occupied?'background:#e8f3ed;color:#246b52':''}">${occupied?"มีผู้เช่า":"ห้องว่าง"}</span></div><p>${occupied?escapeHtml(r.tenant):"ยังไม่มีผู้เช่า"} · ค่าเช่า ${money(r.rent)}</p>${r.phone?`<p>โทร. ${escapeHtml(r.phone)}</p>`:""}<button onclick="editRoom('${r.number}')">แก้ไขข้อมูล →</button></div>`}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function renderRooms(){$("roomGrid").innerHTML=roomData.map(roomCard).join("");}
+function renderDashboard(){let occupied=roomData.filter(r=>r.tenant).length;let pending=bills.filter(b=>b.status!=="ชำระแล้ว").reduce((s,b)=>s+b.total,0);let paid=bills.filter(b=>b.status==="ชำระแล้ว").reduce((s,b)=>s+b.total,0);$("occupied").textContent=occupied;$("pending").textContent=money(pending);$("paid").textContent=money(paid);$("dashboardRooms").innerHTML=roomData.slice(0,6).map(roomCard).join("")+`<div class="room" style="display:grid;place-items:center"><button onclick="showPage('rooms')">ดูห้องทั้งหมด 18 ห้อง →</button></div>`;}
+function editRoom(n){let r=roomData.find(x=>x.number===n);$("editRoomNumber").value=n;$("editRoomLabel").textContent=n;$("editTenant").value=r.tenant||"";$("editPhone").value=r.phone||"";$("editRent").value=r.rent||0;$("editOccupied").value=r.tenant?"occupied":"vacant";$("roomModal").classList.remove("hidden");}
+function closeRoomEditor(){$("roomModal").classList.add("hidden");}
+function saveRoomEditor(){let r=roomData.find(x=>x.number===$("editRoomNumber").value);if(!r)return;let occupied=$("editOccupied").value==="occupied";r.tenant=occupied?$("editTenant").value.trim():"";r.phone=occupied?$("editPhone").value.trim():"";r.rent=Math.max(0,Number($("editRent").value)||0);if(occupied&&!r.tenant){alert("กรุณากรอกชื่อผู้เช่า หรือเลือกสถานะห้องว่าง");return;}persist();closeRoomEditor();renderRooms();renderDashboard();fillRoomSelect();}
+function fillRoomSelect(){$("billRoom").innerHTML=roomData.map(r=>`<option value="${r.number}">ห้อง ${r.number}${r.tenant?" — "+escapeHtml(r.tenant):""}</option>`).join("");}
+function loadRoom(){let r=roomData.find(x=>x.number===$("billRoom").value);if(!r)return;$("rent").value=r.rent||0;$("prevRoom").value=r.prevRoom||0;$("prevAc").value=r.prevAc||0;$("prevWater").value=r.prevWater||0;calc();}
+$("billRoom").addEventListener("change",loadRoom);
+["rent","prevRoom","currRoom","prevAc","currAc","prevWater","currWater","other"].forEach(id=>$(id).addEventListener("input",calc));
+function calc(){let rr=num("currRoom")-num("prevRoom"),aa=num("currAc")-num("prevAc"),ww=num("currWater")-num("prevWater");let valid=rr>=0&&aa>=0&&ww>=0;let a=Math.max(0,rr)*settings.rateRoom,b=Math.max(0,aa)*settings.rateAc,c=Math.max(0,ww)*settings.rateWater,total=num("rent")+a+b+c+num("other");$("calculation").innerHTML=`<div class="calc-row"><span>ไฟห้อง · ${Math.max(0,rr)} หน่วย × ${settings.rateRoom}</span><b>${money(a)}</b></div><div class="calc-row"><span>ไฟแอร์ · ${Math.max(0,aa)} หน่วย × ${settings.rateAc}</span><b>${money(b)}</b></div><div class="calc-row"><span>น้ำ · ${Math.max(0,ww)} หน่วย × ${settings.rateWater}</span><b>${money(c)}</b></div><div class="calc-row"><span>ค่าเช่า</span><b>${money(num("rent"))}</b></div><div class="calc-row"><span>ค่าใช้จ่ายอื่น</span><b>${money(num("other"))}</b></div><div class="calc-row total"><span>ยอดรวม${valid?"":" · โปรดตรวจเลขมิเตอร์"}</span><strong>${money(total)}</strong></div>`;}
+function createBill(){let r=roomData.find(x=>x.number===$("billRoom").value);let vals=["prevRoom","currRoom","prevAc","currAc","prevWater","currWater"].map(num);if(vals[1]<vals[0]||vals[3]<vals[2]||vals[5]<vals[4]){alert("เลขมิเตอร์ครั้งนี้ต้องไม่น้อยกว่าครั้งก่อน");return;}let rr=vals[1]-vals[0],aa=vals[3]-vals[2],ww=vals[5]-vals[4];let items={rent:num("rent"),roomUnits:rr,roomCost:rr*settings.rateRoom,acUnits:aa,acCost:aa*settings.rateAc,waterUnits:ww,waterCost:ww*settings.rateWater,other:num("other"),otherNote:$("otherNote").value};let total=items.rent+items.roomCost+items.acCost+items.waterCost+items.other;let bill={id:Date.now(),room:r.number,tenant:r.tenant,month:$("billMonth").value||new Date().toISOString().slice(0,7),due:$("due").value,items,total,status:"รอชำระ",created:new Date().toISOString()};bills.unshift(bill);r.prevRoom=vals[1];r.prevAc=vals[3];r.prevWater=vals[5];persist();renderDashboard();renderHistory();showInvoice(bill);showPage("invoiceView");}
+function resetBilling(){["currRoom","currAc","currWater","other","otherNote"].forEach(id=>$(id).value=0);loadRoom();}
+function renderHistory(){let body=$("historyRows");body.innerHTML=bills.map(b=>`<tr><td>${b.room}</td><td>${b.month}</td><td>${money(b.total)}</td><td>${b.status}</td><td><button class="secondary" onclick="openBill(${b.id})">เปิดบิล</button></td></tr>`).join("");$("historyEmpty").classList.toggle("hidden",bills.length>0);}
+function openBill(id){let b=bills.find(x=>x.id===id);if(b){showInvoice(b);showPage("invoiceView");}}
+function showInvoice(b){let i=b.items;let date=b.due?new Date(b.due+"T00:00:00").toLocaleDateString("th-TH"):"—";$("invoiceView").innerHTML=`<div class="heading"><div><h2>ตัวอย่างบิล</h2><p>ตรวจสอบข้อมูลก่อนพิมพ์หรือบันทึกเป็น PDF</p></div><button class="secondary" onclick="showPage('history')">กลับประวัติ</button></div><div class="invoice"><div class="invoice-head"><div><h3>${escapeHtml(settings.propertyName||"ใบแจ้งค่าเช่า")}</h3><p>${escapeHtml(settings.contact||"")}</p><p>ห้อง ${b.room} ${b.tenant?"· "+escapeHtml(b.tenant):""}</p></div><div style="text-align:right"><b>ใบแจ้งค่าเช่า</b><p>ประจำเดือน ${b.month}</p><p>ครบกำหนด ${date}</p></div></div><div class="table-wrap"><table><thead><tr><th>รายการ</th><th>หน่วย</th><th>จำนวนเงิน</th></tr></thead><tbody><tr><td>ค่าเช่า</td><td>—</td><td>${money(i.rent)}</td></tr><tr><td>ไฟห้อง</td><td>${i.roomUnits}</td><td>${money(i.roomCost)}</td></tr><tr><td>ไฟแอร์</td><td>${i.acUnits}</td><td>${money(i.acCost)}</td></tr><tr><td>น้ำ</td><td>${i.waterUnits}</td><td>${money(i.waterCost)}</td></tr><tr><td>${escapeHtml(i.otherNote||"ค่าใช้จ่ายอื่น")}</td><td>—</td><td>${money(i.other)}</td></tr></tbody></table></div><div style="display:flex;justify-content:space-between;align-items:center;margin-top:18px"><b>ยอดชำระทั้งหมด</b><div class="invoice-total">${money(b.total)}</div></div><div style="background:#f7faf7;border-radius:10px;padding:13px;margin-top:18px"><b style="font-size:12px">ช่องทางชำระเงิน</b><p>${escapeHtml(settings.paymentInfo||"ยังไม่ได้ตั้งค่าข้อมูลบัญชี")}</p><p>กรุณาส่งหลักฐานการโอนให้ผู้ให้เช่า</p></div><p style="margin-top:18px">สถานะ: <b>${b.status}</b></p></div><div class="actions" style="justify-content:center"><button class="primary" onclick="window.print()">พิมพ์ / บันทึก PDF</button>${b.status!=="ชำระแล้ว"?`<button class="secondary" onclick="markPaid(${b.id})">ยืนยันว่ารับเงินแล้ว</button>`:""}</div>`;}
+function markPaid(id){let b=bills.find(x=>x.id===id);if(b){b.status="ชำระแล้ว";persist();renderDashboard();showInvoice(b);}}
+function saveSettings(){settings={rateRoom:num("rateRoom"),rateAc:num("rateAc"),rateWater:num("rateWater"),propertyName:$("propertyName").value,contact:$("contact").value,paymentInfo:$("paymentInfo").value};localStorage.setItem("mr_settings",JSON.stringify(settings));calc();alert("บันทึกการตั้งค่าแล้ว");}
+function init(){ $("billMonth").value=new Date().toISOString().slice(0,7);$("due").value=new Date().toISOString().slice(0,10);$("rateRoom").value=settings.rateRoom;$("rateAc").value=settings.rateAc;$("rateWater").value=settings.rateWater;$("propertyName").value=settings.propertyName||"";$("contact").value=settings.contact||"";$("paymentInfo").value=settings.paymentInfo||"";fillRoomSelect();loadRoom();renderRooms();renderDashboard();renderHistory();}
+init();
+</script>
+</body>
+</html>
